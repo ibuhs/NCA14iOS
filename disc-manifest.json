@@ -1,0 +1,13 @@
+{
+  "title": "NCAA Football 14",
+  "title_id": "454109B6",
+  "version": "0.0.0.2",
+  "discs": {
+    "1": {
+      "media_id": "25ACE521",
+      "executables": {
+        "default.xex": "b6697d5363bda8e61b5d56fbc5f177e707f0dfa6cfbbd4c25231c40defdc7667"
+      }
+    }
+  }
+}
