@@ -10,7 +10,9 @@ void StartInputScript();  // input_script.cpp
 class Ncaa14App : public rex::app::TitleApp {
  public:
   Ncaa14App() : TitleApp("ncaa14", kPPCImageConfig) {
-    ncaa14::PreferSynchronousShaderCompilation();
+    // NCAA14_BACKGROUND_SHADERS=1 or 0 stands for the switch in the iOS app's settings.
+    const char* background = std::getenv("NCAA14_BACKGROUND_SHADERS");
+    ncaa14::ConfigureShaders(background ? *background == '1' : ncaa14::kBackgroundByDefault);
   }
 
  protected:

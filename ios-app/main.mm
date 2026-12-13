@@ -1,3 +1,4 @@
+#import "background_shaders.h"
 #import <Foundation/Foundation.h>
 
 #include <chrono>
@@ -30,7 +31,7 @@ std::vector<std::string> g_shader_store_seeding;
 class Ncaa14App final : public rex::app::TitleApp {
  public:
   Ncaa14App() : TitleApp("ncaa14", kPPCImageConfig) {
-    ncaa14::PreferSynchronousShaderCompilation();
+    ncaa14::ConfigureShaders(background_shaders::Enabled(ncaa14::kBackgroundByDefault));
   }
 
  protected:
